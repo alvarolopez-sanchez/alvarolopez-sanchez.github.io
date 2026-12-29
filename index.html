@@ -111,6 +111,7 @@ body{--m:#9cc9f5;--bg:color-mix(in srgb,var(--m) 13%,#fffdfd);--tile:#fffefe;--l
 .amu{display:block;width:120px;height:auto;margin:0 0 18px}
 #lang{display:flex;justify-content:flex-end;gap:6px;margin:0 0 12px}#lang button{font:inherit;font-size:.85rem;cursor:pointer;padding:5px 14px;border-radius:999px;border:2px solid var(--line);background:var(--tile);color:var(--fg)}#lang button[aria-pressed=true]{border-color:var(--m);font-weight:700}
 .prow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;width:min(1040px,94vw);margin-left:50%;transform:translateX(-50%)}@media(max-width:760px){.prow{grid-template-columns:1fr;width:auto;margin-left:0;transform:none}}.pcard{padding:12px;min-width:0}.pcard h3{margin:0}.pdb{margin:2px 0 8px;font-size:.8rem;color:var(--mute)}.mol{position:relative;width:100%;height:300px;overflow:hidden;border-radius:16px;background:#fff;touch-action:none}.mol>span{position:absolute;inset:40% 8px auto;text-align:center;color:#46365a;font-size:.85rem}.pbtn{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}.pbtn button{font:inherit;font-size:.8rem;cursor:pointer;padding:4px 12px;border-radius:999px;border:2px solid var(--line);background:var(--tile);color:var(--fg)}.pcard>p:last-child{font-size:.85rem;margin:0}
+.amu{filter:brightness(0)}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .amu{filter:brightness(0) invert(1)}}:root[data-theme=dark] .amu{filter:brightness(0) invert(1)}
 </style>
 </head>
 <body>
